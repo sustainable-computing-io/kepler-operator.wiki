@@ -1,4 +1,4 @@
-# requirement
+# Requirement
 The operator should be able to probe the cluster and nodes to ensure Kepler is running on a supported environment and starts up with the right configuration. 
 
 After Kepler is up, the operator should integrate with Prometheus and Grafana to create a ServiceMonitor and Grafana dashboard, in accordance with the CRD spec. 

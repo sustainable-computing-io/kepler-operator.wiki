@@ -89,19 +89,19 @@ _operations:_
 # Reconcile Loop
 ⚠️ which choice of design is good?
 
-1. Single CR (merge metric and power to the kepler-ds and combine with other install config)
+1. Single CR and Controller (merge metric and power to the kepler-ds and combine with other install config)
 ```mermaid
    flowchart LR;
      machine-config-->integrated-operator-install-->kepler-install-config
 ```
-2. Single install CR + metric CR + power CR 
+2. Single install CR and Controller + metric CR and Controller + power CR and Controller
 ```mermaid
    flowchart TD;
      machine-config-->integrated-operator-install-->kepler-install
      kepler-collected-metric
      kepler-exported-power
 ```
-3. machine-config CR + integrated-operator-install CR + metric CR + power CR 
+3. machine-config CR and Controller + integrated-operator-install CR and Controller + metric CR and Controller + power CR and Controller 
 ```mermaid
    flowchart LR;
      machine-config; 

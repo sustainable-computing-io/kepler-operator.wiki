@@ -113,8 +113,8 @@ _operations:_
 |reconcile choice|advantage|disadvantage|
 |---|---|---|
 |single|single point of modify|frequently activate unnecessary logics on install, bad code readability|
-|single install + metric + power|separate infrequent change from relatively-frequent change||
-|all separated|clean logic, separates different functionality||
+|single install + metric + power|separate infrequent change from relatively-frequent change, improved abstraction||
+|all separated|clean logic, separates different functionality, most ideal abstraction||
 
 
 

@@ -116,5 +116,5 @@ _operations:_
 |single install + metric + power|separate infrequent change from relatively-frequent change, improved abstraction||
 |all separated|clean logic, separates different functionality, most ideal abstraction||
 
-
+⚠️ Should the integrated operators also be separated into their own controllers? This may be useful if users want to use different dashboards (not just Grafana)
 

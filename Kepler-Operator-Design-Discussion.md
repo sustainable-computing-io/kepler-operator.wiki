@@ -22,7 +22,7 @@ prometheus:
 grafana:
 ```
 _operations:_
-- install prometheus
+- install prometheus (https://github.com/prometheus-operator/prometheus-operator)
 - install grafana
 - deploy datasource
 - :warning: deploy dashboard-script?

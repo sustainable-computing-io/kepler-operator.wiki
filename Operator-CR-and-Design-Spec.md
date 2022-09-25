@@ -113,10 +113,26 @@ type ModelServerSpec struct {
 
 // KeplerDependencySpec defines the desired state of KeplerDependency
 type KeplerDependencySpec struct {
-	// INSERT ADDITIONAL SPEC FIELDS - desired state of cluster
-	// Important: Run "make" to regenerate code after modifying this file
 	ModelServer ModelServerSpec `json:"modelServer,omitempty"`
 	Estimator   EstimatorSpec   `json:"estimatorSpec,omitempty"`
 	Collector   CollectorSpec   `json:"collectorSpec,omitempty"`
+}
+```
+Design Spec for Prometheus Operator use
+```code
+import (
+	"github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring/v1alpha1"
+)
+type ServiceMonitorSpec struct {
+	ServiceMonitor v1.ServiceMonitorSpec `json:"serviceMonitor,omitempty"`
+}
+```
+Design Spec for Grafana Operator use
+```code
+import (
+	"github.com/grafana-operator/grafana-operator/pkg/apis/integreatly/v1alpha1"
+)
+type ServiceMonitorSpec struct {
+	ServiceMonitor v1.ServiceMonitorSpec `json:"serviceMonitor,omitempty"`
 }
 ```

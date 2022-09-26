@@ -118,7 +118,7 @@ type KeplerDependencySpec struct {
 	Collector   CollectorSpec   `json:"collectorSpec,omitempty"`
 }
 ```
-Design Spec for Prometheus Operator use
+~~Design Spec for Prometheus Operator use
 ```code
 import (
 	"github.com/prometheus-operator/prometheus-operator/pkg/apis/monitoring/v1alpha1"
@@ -135,4 +135,4 @@ import (
 type ServiceMonitorSpec struct {
 	ServiceMonitor v1.ServiceMonitorSpec `json:"serviceMonitor,omitempty"`
 }
-```
+```~~

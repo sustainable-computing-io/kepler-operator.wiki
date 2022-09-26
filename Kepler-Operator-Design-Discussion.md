@@ -14,7 +14,7 @@ cgroup2:
  enable: (default: true)
 ```
 _operations:_
-- deploy MachineConfigPool using node-selector
+- deploy MachineConfigPool using node-selector (:warning: do we have to select node?)
 - deploy cgroupv2 MachineConfig
 ## integrated-operator-install
 ```yaml
@@ -23,7 +23,7 @@ grafana:
 ```
 _operations:_
 - install prometheus (https://github.com/prometheus-operator/prometheus-operator)
-- install grafana
+- install grafana (github.com/grafana-operator/grafana-operator)
 - deploy datasource
 - :warning: deploy dashboard-script?
 
@@ -41,7 +41,7 @@ daemon:
 model-server:
     enabled: (default: :warning:false)
     storage:
-      type: (default: in-memory ? , values: hostpath, external)
+      type: (default: local? , values: local, hostpath, nfs, external (such as via s3))
       path: (default: models)
     sampling-period:
 ```
@@ -49,6 +49,7 @@ _operations:_
 - deploy model-server
 - deploy model-server-service
 - deploy rbac-related resources (serviceaccount, clusterrole, clusterrolebinding)
+- deploy corresponding pv, pvc if hostpath or nfs
 - deploy daemonset (w/wo estimator)
 - deploy exporter-service
 - deploy servicemonitor

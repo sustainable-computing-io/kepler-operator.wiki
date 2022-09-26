@@ -37,25 +37,37 @@ any of able extendable should base on minimum scope, for example port setting.
 and free for request as github issue for new tools integration.
 
 
-Discussion:
-1. Should kepler-operator take care of monitoring system installation(such as prometheus)?
-1.1. kepler-scope: take care of only kepler itself (kepler-model-server, kepler-estimator)
-1.2. add-ons (outside kepler): 
-     - plugin with supported monitoring system such as servicemonitor for prometheus
-     - adapters for MachineConfig of OpenShift
+## Summary of Discussion
+1. Operator Scope
+   there will be two broad scopes.
+   - kepler-system
+     - collector
+     - estimator (disable by default)
+     - model-server (disable by default)
+   - add-ons (kepler-defined CRs of external systems)
+     - prometheus
+       - [ServiceMonitor](https://github.com/sustainable-computing-io/kepler/blob/main/manifests/kubernetes/keplerExporter-serviceMonitor.yaml)
+     - openshift-machine-config
+       - [MachineConfig](https://github.com/sustainable-computing-io/kepler/blob/main/manifests/openshift/cluster-prereqs/50-worker-kernel-devel-cgroupv2.yaml) 
 
-2. What is our main target?
-   - both platforms and based on AddOns we can support OpenShift
-   - currently only bare metal and very rough support for VM 
+2. Current focus systems to support
+   - Underlying Node
+     - Intel Architecture
+     - Bare metal
+     - cgroupv1/cgroupv2
+     - with/without RAPL
+   - Cluster
+     - OpenShift
+     - Plain Kubernetes
 
-3. Different image for different CPU arch (be configured or auto-discover)
-   - get node info from node resource 
-   - compose single virtual image covering all architectures (latest tag) or arch-specific tag 
-   - between VM and bare metal 
-   Let start with underlying intel architecture
+3. Design to support
+   - Support multiple underlying CPU Architecture
+     - auto-discovered by
+       - Node resource info
+       - (discovery daemonset if need, [reference](https://github.com/rook/rook/blob/master/pkg/operator/k8sutil/node.go))
+     - blind arch-specific tag from user with latest tag? (pull arch-specific tag to node-local registry and tag with common tag such as latest)
 
-
-
+4. Update [Kepler CR](https://github.com/sustainable-computing-io/kepler-operator/wiki/Operator-CR-and-Design-Spec)
 
 
 

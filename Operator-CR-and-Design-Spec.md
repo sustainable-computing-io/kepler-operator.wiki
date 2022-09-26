@@ -34,6 +34,9 @@ estimator:
       value:
 model-server:
     install: (true|false)
+    data-source: # use grafana data source for reference
+      type: (prometheus)
+      endpoint: 
     image: 
     query-step:
     sampling-interval:
@@ -44,6 +47,13 @@ model-server:
       type: local
       hostPath: 
       ...
+add-ons:
+  prometheus:
+    enable: (true|false)
+    service-monitor: # value to patch to default service monitor template
+  openshift-machine-config:
+    cgroupv2-config: (true|false)
+    ...
 ```
 Design Spec for Kepler
 ```code

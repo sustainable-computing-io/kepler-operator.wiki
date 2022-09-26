@@ -1,20 +1,19 @@
 CR for Kepler
 ```yaml
 collector:
-    image:
-    sources:
-      cgroupv2: (enable|disable)
+    source-metrics:
+      cgroup: (enable|disable)
       bpf: 
       counters: 
-      kubelet:
+      kubelet: 
     ratio-metrics:
-      global:
       core: (cpu_cycles)
       uncore: 
       dram:
+      others:
 estimator:
+    initial-model: (true|false)
     enable: (true|false)
-    image:
     strategy:
     - node-selector:
         [label]: [value]

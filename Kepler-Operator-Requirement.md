@@ -42,7 +42,28 @@ Discussion:
 1.1. kepler-scope: take care of only kepler itself (kepler-model-server, kepler-estimator)
 1.2. add-ons (outside kepler): 
      - plugin with supported monitoring system such as servicemonitor for prometheus
-     - adapters
+     - adapters for MachineConfig of OpenShift
+
+2. What is our main target?
+   - both platforms and based on AddOns we can support OpenShift
+   - currently only bare metal and very rough support for VM 
+
+3. Different image for different CPU arch (be configured or auto-discover)
+   - get node info from node resource 
+   - compose single virtual image covering all architectures (latest tag) or arch-specific tag 
+   - between VM and bare metal 
+   Let start with underlying intel architecture
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -35,3 +35,14 @@ optional:
 
 any of able extendable should base on minimum scope, for example port setting.
 and free for request as github issue for new tools integration.
+
+
+Discussion:
+1. Should kepler-operator take care of monitoring system installation(such as prometheus)?
+1.1. kepler-scope: take care of only kepler itself (kepler-model-server, kepler-estimator)
+1.2. add-ons (outside kepler): 
+     - plugin with supported monitoring system such as servicemonitor for prometheus
+     - adapters
+
+
+

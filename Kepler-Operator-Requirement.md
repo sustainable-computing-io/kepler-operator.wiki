@@ -70,7 +70,7 @@ and free for request as github issue for new tools integration.
 4. Update [Kepler CR](https://github.com/sustainable-computing-io/kepler-operator/wiki/Operator-CR-and-Design-Spec)
 
 
-
+How should the new api look like? Should we define a group for KeplerSystem and a group for KeplerAddons and then define corresponding controllers for Kepler System and Kepler Addons?
 
 
 

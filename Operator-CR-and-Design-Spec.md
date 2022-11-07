@@ -16,7 +16,7 @@ The proposed CRs
 
 - Each components should be represented as a separate CR and managed by a separate controller
 
-CR for Kepler
+## CR for Kepler
 ```yaml
 collector:
     source-metrics:
@@ -73,7 +73,7 @@ add-ons:
     cgroupv2-config: (true|false)
     ...
 ```
-Design Spec for Kepler
+## Design Spec for Kepler
 ```code
 // +kubebuilder:validation:Enum=FooOne;FooTwo
 type ModelPipeline string

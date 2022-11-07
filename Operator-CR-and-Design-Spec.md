@@ -1,3 +1,21 @@
+Following the existing discussion [here](https://github.com/sustainable-computing-io/kepler-operator/wiki/Kepler-Operator-Design-Discussion) 
+
+## CR and Controllers:
+
+The proposed CRs
+
+```mermaid
+      flowchart TD;
+     machine-config
+     kepler-install
+     kepler-collected-metric
+     kepler-exported-power
+``` 
+
+- Instead of using `integrated-operator-install` to install `prometheus` and `grafana` via the operator, it should be left upon the user to set up the monitoring stack.
+
+- Each components should be represented as a separate CR and managed by a separate controller
+
 CR for Kepler
 ```yaml
 collector:

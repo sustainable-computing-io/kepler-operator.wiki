@@ -44,3 +44,8 @@ spec:
 ```
 
 ## Open Questions
+- [ ] `kepler-collectd-metric` and `kepler-exported-power` What these components are meant to do ? It seems like they set some configurations. Where does Kepler use these [configs](https://github.com/sustainable-computing-io/kepler-operator/wiki/Kepler-Operator-Design-Discussion#kepler-collected-metric)?
+
+- [ ] Should the Operator for now just expose model weights and and have an option to also enable online training as long as energy metrics are supported (or should the operator just use the model server for exposing the models). If we want to enable online training, how do we intend to store the new models. Should it just be stored as PVs?
+
+

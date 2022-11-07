@@ -1,4 +1,4 @@
-# This doc covers the design and spec discussion for the ongoing Kepler Operator v1
+## Design and spec discussion Kepler Operator v1
 
 Following the existing discussion [here](https://github.com/sustainable-computing-io/kepler-operator/wiki/Kepler-Operator-Design-Discussion) 
 

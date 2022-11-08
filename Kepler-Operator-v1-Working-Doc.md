@@ -64,6 +64,8 @@ spec:
       EXPORT_METRICS: cpu_cycles, cached_miss, cpu_time, ...
     ```
     Currently, the list of metrics from each source (COUNTER,CGROUP,etc.) is fixed for grouping power models. Shall we change? (low priority)
+
+    Additionally, some configurations are still hard-coded such as PodTotalPowerModelConfig in [pod_power.go](https://github.com/sustainable-computing-io/kepler/blob/7321bcbc28d81616336d114a4a6cf63f65672b2e/pkg/model/pod_power.go#L34).
 - [ ] Should the Operator for now just expose model weights and and have an option to also enable online training as long as energy metrics are supported (or should the operator just use the model server for exposing the models). If we want to enable online training, how do we intend to store the new models. Should it just be stored as PVs?
 
 

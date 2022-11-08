@@ -55,7 +55,7 @@ spec:
     kind: ConfigMap
     metadata:
       name: kepler-cfm
-      namespace: monitoring
+      namespace: kepler-system
     data:
       SOURCE.COUNTER: enabled
       SOURCE.CGROUP: enabled

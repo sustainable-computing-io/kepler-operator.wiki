@@ -63,6 +63,23 @@ spec:
       SOURCE.GPU: enabled
       EXPORT_METRICS: cpu_cycles, cached_miss, cpu_time, ...
     ```
+    Then link this config map to the deployment.
+    ```yaml
+    spec:
+      volumes:
+      - name: cfm
+        configMap:
+          name: kepler-model-server-cfm
+      containers:
+      - name: server-api
+        image: quay.io/sustainable_computing_io/kepler:latest
+        ...
+        volumeMounts:
+          - name: cfm
+            mountPath: /etc/config
+            readOnly: true
+    ```
+
     Currently, the list of metrics from each source (COUNTER,CGROUP,etc.) is fixed for grouping power models. Shall we change? (low priority)
 
     Additionally, some configurations are still hard-coded such as PodTotalPowerModelConfig in [pod_power.go](https://github.com/sustainable-computing-io/kepler/blob/7321bcbc28d81616336d114a4a6cf63f65672b2e/pkg/model/pod_power.go#L34).

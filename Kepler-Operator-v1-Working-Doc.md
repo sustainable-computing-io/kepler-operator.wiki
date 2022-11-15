@@ -28,7 +28,7 @@ metadata:
 spec:
  scape-interval:
  daemon:
-   exporter:
+   collector:
      image:
      port: (default: 9102)
    estimator-sidecar:

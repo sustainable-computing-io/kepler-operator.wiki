@@ -27,20 +27,19 @@ metadata:
  namespace: kepler-system
 spec:
  scape-interval:
- daemon:
-   collector:
-     image:
-     port: (default: 9102)
-   estimator-sidecar:
-     enabled: (default: false)
-     image:
-     mnt-path: (default: /tmp)
+ collector:
+   image:
+   port: (default: 9102)
+ estimator-sidecar:
+   enabled: (default: false)
+   image:
+   mnt-path: (default: /tmp)
  model-server:
-     enabled: (default: :warning:false)
-     storage:
-       type: (default: local? , values: local, hostpath, nfs, external (such as via s3))
-       path: (default: models)
-     sampling-period:
+   enabled: (default: :warning:false)
+   storage:
+     type: (default: local? , values: local, hostpath, nfs, external (such as via s3))
+     path: (default: models)
+   sampling-period:
 ```
 
 ## Open Questions
